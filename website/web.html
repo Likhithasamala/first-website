@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <style>
+   body{
+    background-color: rgb(221, 191, 221);
+   }
+   .navbar{
+    height: 125px;
+    background-color: black;
+   }
+    .header{
+      background-color: antiquewhite;
+    }
+ .image-container{
+  margin-top: 150px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-width: 100%;
+ }
+ .row {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    text-align: center;
+}
+.column {
+    float: right;
+    width: 33.33%;
+    padding: 7px;
+    transition: transform 0.5;
+}
+.carousel-item{
+  background-color: black;
+}
+  </style>
+  </head>
+  <body data-bs-spy="scroll" data-bs-target=".navbar" >
+    
+   
+<div class="navbar">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <div class="header">
+  <nav class="navbar navbar-expand-lg bg-white fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">
+        <img src="logo.png" class="img-fuild">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+       
+       <span class="ti-align-justify navbar-toggler-icon"></span>
+
+       </span> <!--span class="navbar-toggler-icon"></span-->
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+
+            <a class="nav-link " href="#home">Home</a>
+            
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="about.html">about</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="special offers.html">special offer</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contact.html">contact</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="login.html">login</a>
+            
+          </li>
+        </ul>
+        <form class="d-flex" role="search" >
+          <input class="form-control me-2" type="search" placeholder="Search by any product,brand...." aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+  
+      </div>
+      </div>
+        </nav>
+        </div></div></div></div>
+
+
+
+
+
+<div class="image-container">
+        <div id="carouselExampleCaptions" class="carousel slide">
+          <div class="carousel-indicator>
+
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
+          <div class="carousel-inner">
+            <div class="carousel-item active" style="background-color: black;">
+              <img src="img1.jpeg" class="d-block w-100" alt="..." width="140px">
+              <div class="carousel-caption d-none d-md-block" style="background-color: rgb(230, 135, 18);" >
+                <h5 style="color:white" >MIN.70% OFF</h5>
+                <p style="color: white;">The Genz store For the Young & Fearless</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="carousel-item active" style="background-color: black;">
+              <img src="home.png" class="d-block w-100" alt="..." width="140px" >
+              <div class="carousel-caption d-none d-md-block"  style="background-color: white;">
+                <h5 style="color:black;">special offer</h5>
+                <p style="color: black;">Dress like you're already famous</p>
+              </div>
+            </div></div>
+            
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+          </button>
+        </div>
+</div>
+
+<div class="container mt-5">
+  <div class="row">
+    <h1><u>MEN SECTION</u></h1>
+      <!-- Image 1 -->
+      <div class="col-md-4 text-center">
+          <a href="product1.html">
+              <img src="img13.avif" class="img-fluid" alt="Image 1" width="400px">
+          </a>
+          <h6>slim fit shirt with band collar</h6>
+          <p>₹662.00 INR*</p>
+      </div>
+      <!-- Image 2 -->
+      <div class="col-md-4 text-center">
+          <a href="product2.html">
+              <img src="img14.avif" class="img-fluid" alt="Image 2">
+          </a>
+          <h6>navy blue shirt
+          </h6>
+          <p>₹999.00 INR*</p>
+      </div>
+      <!-- Image 3 -->
+      <div class="col-md-4 text-center">
+          <a href="product3.html">
+              <img src="img15.avif" class="img-fluid" alt="Image 3">
+          </a>
+          <h6>olive gree shirt</h6>
+          <p>₹958.00 INR*</p>
+      </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+
+<div class="container mt-5">
+  <div class="row">
+    <h1><u>WOMEN SECTION</u></h1>
+      <!-- Image 1 -->
+      <div class="col-md-4 text-center">
+          <a href="product4.html">
+              <img src="img16.avif" class="img-fluid" alt="Image 1" width="400px">
+          </a>
+          <h6>green Dress</h6>
+          <p>₹499.00 INR*</p>
+      </div>
+      <!-- Image 2 -->
+      <div class="col-md-4 text-center">
+          <a href="product5.html">
+              <img src="img17.avif" class="img-fluid" alt="Image 2">
+          </a>
+          <h6>blue dress with white pipeing</h6>
+          <p>₹666.00 INR*</p>
+      </div>
+      <!-- Image 3 -->
+      <div class="col-md-4 text-center">
+          <a href="product6.html">
+              <img src="img18.avif" class="img-fluid" alt="Image 3">
+          </a>
+          <h6>black dress</h6>
+          <p>
+            ₹899.00 INR*
+          </p>
+      </div>
+  </div>
+</div>
+
+<!-- Bootstrap JS -->
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.3/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
